@@ -1,0 +1,7 @@
+version: 1
+bundleID: fr.horizon.app
+infoPath: Reglages/Info.plist
+iconPath: Reglages/AppIcon.png
+resources:
+- Ressources/python
+- Ressources/Frameworks

@@ -1,0 +1,15 @@
+# Fabriqué : l'IPA se publie dans une Release, pas dans le dépôt
+*.ipa
+__pycache__/
+
+# Ancienne version qui passait par le PC, et notes personnelles
+/serveur/
+/public/
+/tests/
+/outils/
+/package.json
+/Démarrer Horizon.cmd
+/LISEZ-MOI.md
+/docs/conception.md
+/docs/version-pc.md
+/A-PUBLIER/
