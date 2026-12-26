@@ -1,5 +1,7 @@
 # Horizon
 
+[English](README.en.md)
+
 Une app iPhone pour enregistrer une vidéo ou un son à partir d'un lien public. L'iPhone fait tout lui-même : pas d'ordinateur allumé, pas de serveur, pas de compte à créer dans l'app.
 
 - Les vidéos vont dans **Photos**.
@@ -12,7 +14,7 @@ iPhone avec iOS 17 ou plus récent. L'app est en français.
 
 Horizon n'est pas sur l'App Store. Il faut un ordinateur une première fois, puis à chaque réinstallation.
 
-1. Télécharge `Horizon.ipa` dans la page **Releases** de ce dépôt.
+1. Télécharge `Horizon.ipa` depuis la [dernière version](https://github.com/ismollite/Horizon/releases/latest).
 2. Installe [iloader](https://github.com/nab138/iloader/releases) sur l'ordinateur. Sous Windows, il faut aussi [iTunes](https://apple.co/ms).
 3. Branche l'iPhone, déverrouille-le et touche **Se fier**.
 4. Dans iloader, connecte ton compte Apple, choisis l'iPhone, puis importe `Horizon.ipa`.
@@ -21,6 +23,14 @@ Horizon n'est pas sur l'App Store. Il faut un ordinateur une première fois, pui
 
 Avec un compte Apple gratuit, l'app cesse de s'ouvrir au bout de 7 jours : refais l'étape 4.
 iloader est un projet indépendant de Horizon. C'est à lui que tu confies ton compte Apple, jamais à Horizon.
+
+### Avec SideStore ou AltStore
+
+Si tu utilises déjà l'un des deux, ajoute cette source pour installer Horizon et recevoir ses mises à jour :
+
+```
+https://raw.githubusercontent.com/ismollite/Horizon/main/source.json
+```
 
 ## Limites
 

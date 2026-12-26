@@ -1,0 +1,42 @@
+{
+  "name": "Horizon",
+  "identifier": "io.github.ismollite.horizon",
+  "subtitle": "Vidéos et sons, directement sur l'iPhone.",
+  "description": "Source officielle de Horizon, une app gratuite et open source.",
+  "iconURL": "https://raw.githubusercontent.com/ismollite/Horizon/main/iphone/Reglages/AppIcon.png",
+  "website": "https://github.com/ismollite/Horizon",
+  "tintColor": "#FF9E54",
+  "featuredApps": ["fr.horizon.app"],
+  "apps": [
+    {
+      "name": "Horizon",
+      "bundleIdentifier": "fr.horizon.app",
+      "developerName": "ismollite",
+      "subtitle": "Enregistre une vidéo ou un son à partir d'un lien public.",
+      "localizedDescription": "Colle ou partage un lien public, choisis vidéo ou son : l'iPhone fait tout lui-même, sans serveur, sans publicité et sans compte à créer dans l'app.\n\nLes vidéos vont dans Photos, les sons restent dans Horizon et dans Fichiers.\n\nEnregistre seulement tes propres contenus, ou ceux que tu as le droit de copier. Horizon n'est affilié à aucun des sites pris en charge.",
+      "iconURL": "https://raw.githubusercontent.com/ismollite/Horizon/main/iphone/Reglages/AppIcon.png",
+      "tintColor": "#FF9E54",
+      "category": "utilities",
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "1.0.0",
+          "buildVersion": "1",
+          "date": "2026-12-26T17:24:54Z",
+          "localizedDescription": "Première version publique.",
+          "downloadURL": "https://github.com/ismollite/Horizon/releases/download/v1.0.0/Horizon.ipa",
+          "size": 66959135,
+          "sha256": "2bba0ab7f866315da2f42f64747972d0540e056d2deefeea63c9b4fc8d644282",
+          "minOSVersion": "17.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSPhotoLibraryAddUsageDescription": "Horizon ajoute à ta galerie les vidéos que tu télécharges."
+        }
+      }
+    }
+  ],
+  "news": []
+}
